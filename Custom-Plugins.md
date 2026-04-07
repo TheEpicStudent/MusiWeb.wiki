@@ -1,4 +1,3 @@
-# Custom Plugins
 Custom Plugins are used to test plugins locally. To use custom plugins, you must do these steps first:\
 Go to Settings > Experimental Features > Custom Plugins > Enable\
 \
