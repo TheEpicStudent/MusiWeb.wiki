@@ -13,4 +13,4 @@ The JS and the CSS must be links to the raw data. You can easily do this though 
 ```
 javascript:(()=>{pluginvars={"plugin":{"name":"Name","auth":"Auth","quick":"Quick description of the plugin","longer":"A longer description of your plugin","contents":{"javascript":"https://example.com/index.js","css":"https://example.com/index.css"}},"placeholder":false};})()
 ```
-Then, run the bookmarklet in MusiWeb, and in the console, run `loadCustomPlugin()`.
+Then, run the bookmarklet in MusiWeb, and go to Settings > Run Custom Plugin
